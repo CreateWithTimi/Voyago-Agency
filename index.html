@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover the world with Wayfarer - Your trusted travel companion for curated adventures"
+    />
+    <title>Wayfarer Travel - Discover the World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="theme-toggle" class="theme-toggle-input" />
+
+    <div class="app">
+      <header class="navbar">
+        <div class="container">
+          <div class="navbar-content">
+            <div class="logo">
+              <span class="logo-text">Wayfarer</span>
+              <span class="logo-dot"></span>
+            </div>
+
+            <nav class="nav-links">
+              <a href="#destinations">Destinations</a>
+              <a href="#why-us">Why Us</a>
+              <a href="#cta" class="btn btn-primary">Book Now</a>
+            </nav>
+
+            <label for="theme-toggle" class="theme-toggle-btn">
+              <span class="sr-only">Switch to dark theme</span>
+              <svg
+                class="sun-icon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="5" />
+                <line x1="12" y1="1" x2="12" y2="3" />
+                <line x1="12" y1="21" x2="12" y2="23" />
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                <line x1="1" y1="12" x2="3" y2="12" />
+                <line x1="21" y1="12" x2="23" y2="12" />
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+              </svg>
+              <svg
+                class="moon-icon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" aria-label="Hero">
+          <div class="container">
+            <div class="grid grid-2">
+              <div class="hero-content">
+                <h1 class="hero-title">
+                  Discover the World with
+                  <span class="gradient-text">Wayfarer</span>
+                </h1>
+                <p class="hero-subtitle">
+                  Your journey begins here. Explore breathtaking destinations,
+                  create unforgettable memories, and travel with confidence.
+                </p>
+
+                <div class="search-bar card">
+                  <div class="search-fields">
+                    <div class="search-field">
+                      <label for="destination">Destination</label>
+                      <input
+                        type="text"
+                        id="destination"
+                        placeholder="Where to?"
+                      />
+                    </div>
+                    <div class="search-field">
+                      <label for="date">Date</label>
+                      <input type="date" id="date" />
+                    </div>
+                    <div class="search-field">
+                      <label for="travelers">Travelers</label>
+                      <input type="number" id="travelers" min="1" value="2" />
+                    </div>
+                  </div>
+                  <button class="btn btn-primary btn-search">
+                    Search Trips
+                  </button>
+                </div>
+              </div>
+
+              <div class="hero-visual">
+                <div class="visual-placeholder">
+                  <div class="visual-icon">✈️</div>
+                  <p>Animation Placeholder</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="destinations"
+          class="destinations section"
+          aria-label="Popular Destinations"
+        >
+          <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-subtitle">
+              Explore the world's most captivating places
+            </p>
+
+            <div class="grid grid-3">
+              <article class="card destination-card">
+                <div class="card-image">
+                  <div class="image-placeholder destination-alps">
+                    <span class="image-emoji">🏔️</span>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">Swiss Alps</h3>
+                  <p class="card-description">
+                    Experience pristine mountain peaks, charming villages, and
+                    world-class skiing in the heart of Europe.
+                  </p>
+                  <button class="btn btn-secondary">View Details</button>
+                </div>
+              </article>
+
+              <article class="card destination-card">
+                <div class="card-image">
+                  <div class="image-placeholder destination-maldives">
+                    <span class="image-emoji">🏖️</span>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">Maldives</h3>
+                  <p class="card-description">
+                    Discover crystal-clear waters, white sandy beaches, and
+                    luxury overwater bungalows in paradise.
+                  </p>
+                  <button class="btn btn-secondary">View Details</button>
+                </div>
+              </article>
+
+              <article class="card destination-card">
+                <div class="card-image">
+                  <div class="image-placeholder destination-tokyo">
+                    <span class="image-emoji">🗼</span>
+                  </div>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">Tokyo</h3>
+                  <p class="card-description">
+                    Immerse yourself in cutting-edge technology, ancient
+                    temples, and vibrant street culture.
+                  </p>
+                  <button class="btn btn-secondary">View Details</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="why-us"
+          class="features section"
+          aria-label="Why Choose Us"
+        >
+          <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <p class="section-subtitle">Travel with confidence and ease</p>
+
+            <div class="grid grid-3">
+              <div class="card feature-card">
+                <div class="feature-icon">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M9 11l3 3L22 4" />
+                    <path
+                      d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"
+                    />
+                  </svg>
+                </div>
+                <h3 class="card-title">Curated Experiences</h3>
+                <p class="card-description">
+                  Hand-picked destinations and activities tailored to your
+                  preferences and travel style.
+                </p>
+              </div>
+
+              <div class="card feature-card">
+                <div class="feature-icon">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                </div>
+                <h3 class="card-title">Flexible Booking</h3>
+                <p class="card-description">
+                  Easy modifications, free cancellations, and payment plans that
+                  work with your schedule.
+                </p>
+              </div>
+
+              <div class="card feature-card">
+                <div class="feature-icon">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <h3 class="card-title">24/7 Support</h3>
+                <p class="card-description">
+                  Our expert travel team is available around the clock to assist
+                  you wherever you are.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cta" class="cta section" aria-label="Call to Action">
+          <div class="container">
+            <div class="cta-content panel">
+              <h2 class="cta-title">Ready for your next adventure?</h2>
+              <p class="cta-subtitle">
+                Start exploring amazing destinations and create memories that
+                last a lifetime
+              </p>
+              <button class="btn btn-primary btn-large">Start Booking</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container">
+          <p class="footer-text">
+            © 2025 Wayfarer Travel — All journeys begin with a click.
+          </p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
